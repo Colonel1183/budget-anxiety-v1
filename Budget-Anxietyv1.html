@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>budget-anxiety-v1.html</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: white;
+        margin: 20px;
+        line-height: 1.45;
+        color: #222;
+        max-width: 700px;
+    }
+
+    h1, h2, .center {
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 28px;
+        margin-bottom: 5px;
+    }
+
+    h2 {
+        font-size: 18px;
+        margin-top: 0;
+        margin-bottom: 15px;
+        font-weight: normal;
+        color: #444;
+        line-height: 1.4;
+    }
+
+    .intro {
+        text-align: center;
+        margin-bottom: 20px;
+        line-height: 1.4;
+    }
+
+    .button {
+        display: block;
+        width: 160px;
+        background: #1e73be;
+        color: white;
+        padding: 8px 0;
+        text-align: center;
+        margin: 12px auto;
+        text-decoration: none;
+        font-size: 16px;
+        border-radius: 30px;
+        cursor: pointer;
+        line-height: 1.2;
+    }
+
+    .section {
+        display: none;
+        margin-top: 10px;
+        padding: 10px 0;
+    }
+
+    .highlight-big {
+        font-weight: bold;
+        font-size: 20px;
+        color: #b30000;
+        text-align: center;
+    }
+
+    .highlight-small {
+        font-weight: bold;
+        font-size: 18px;
+        color: #b30000;
+        text-align: center;
+    }
+
+    .closing {
+        text-align: center;
+        margin-top: 25px;
+        line-height: 1.5;
+    }
+
+    .share {
+        text-align: center;
+        font-style: italic;
+        font-size: 20px;
+        margin-top: 10px;
+        color: #444;
+    }
+</style>
+
+<script>
+function toggle(id) {
+    var section = document.getElementById(id);
+    section.style.display = section.style.display === "block" ? "none" : "block";
+}
+</script>
+</head>
+
+<body>
+
+<h1>Single Working Mom’s Bill-Paying Helper</h1>
+
+<h2>
+Buy yourself time. Find a little peace.<br>
+Take one step forward.
+</h2>
+
+<div class="intro">
+    <p>Choose the first step below when you're ready.</p>
+    <p>Click the first Blue Button to get started.</p>
+</div>
+
+<a class="button" onclick="toggle('step1')">Put Bills in Order</a>
+<div id="step1" class="section">
+    <p><strong>Ask yourself:</strong><br>
+    “What absolutely has to be paid so I can live, work, and care for my family?”</p>
+
+    <p>These are your non‑negotiables:</p>
+    <ul>
+        <li>Rent or mortgage</li>
+        <li>Electricity</li>
+        <li>Food</li>
+        <li>Transportation</li>
+        <li>Childcare (if needed)</li>
+    </ul>
+
+    <p><strong>Next ask:</strong><br>
+    “What can wait a week or two, or be negotiated?”</p>
+
+    <p>These are usually more flexible:</p>
+    <ul>
+        <li>Phone</li>
+        <li>Internet</li>
+        <li>Cable</li>
+        <li>Small debts</li>
+        <li>Credit cards</li>
+        <li>Subscriptions</li>
+    </ul>
+</div>
+
+<a class="button" onclick="toggle('step2')">Prepare to Make Calls</a>
+<div id="step2" class="section">
+    <p>Make a simple list of your lenders and service providers.  
+    Start with the one that feels the most urgent or stressful.</p>
+
+    <p>When you call, be:</p>
+    <ul>
+        <li>Polite</li>
+        <li>Calm</li>
+        <li>Honest</li>
+    </ul>
+
+    <p>You can say:<br>
+    “I’m going through a financial hardship right now. Can you work out a temporary hardship plan with me?  
+    I want to stay in touch and honor whatever agreement we make.”</p>
+</div>
+
+<a class="button" onclick="toggle('step3')">Take Action in 2 Minutes</a>
+<div id="step3" class="section">
+    <p>You don’t need to fix everything today. Just take one step.</p>
+
+    <p><strong>1. Make your first priority payment as soon as possible.</strong><br>
+    Even a partial payment shows good faith.</p>
+
+    <p><strong>2. Make your first phone call today.</strong><br>
+    Write a short script so you feel prepared and steady.</p>
+
+    <p>Companies respond better to people who:</p>
+    <ul>
+        <li>Are honest</li>
+        <li>Keep them informed</li>
+        <li>Follow through</li>
+    </ul>
+</div>
+
+<a class="button" onclick="toggle('step4')">Now Relax</a>
+<div id="step4" class="section">
+    <p><strong>Congratulations,</strong></p>
+
+    <p>You have a plan. You took action. You moved forward.</p>
+
+    <p>You survived another day, another week, another month — and you’re going to be okay if you keep working your plan.</p>
+
+    <p class="highlight-big">You’re stronger than you realize.</p>
+    <p class="highlight-small">Smarter than you think, and braver for taking these first few steps.</p>
+
+    <div class="closing">
+        <p>Stay in charge of your finances and your life. You’ve got this.</p>
+        <p class="share">If this page helped you, please share it with another mom who needs hope today.</p>
+    </div>
+</div>
+
+</body>
+</html>
